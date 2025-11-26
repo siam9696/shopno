@@ -1,0 +1,13 @@
+@import "tailwindcss";
+#root,
+html,
+body {
+  height: 100%;
+  background-color: black;
+}
+html{
+  overflow: auto;
+}
+
+
+
